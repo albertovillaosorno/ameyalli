@@ -1,0 +1,9 @@
+# Core normalization policies
+* text=auto eol=lf
+
+# Documentation
+*.md text eol=lf linguist-detectable
+*.pdf binary linguist-detectable
+
+# Readme override
+README.md text eol=lf linguist-documentation=false linguist-detectable=true

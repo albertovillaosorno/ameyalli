@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "—"
+title: "Ameyalli Yetlanezi"
+authors:
+  - given-names: Alberto
+    family-names: Villa Osorno
+    orcid: "https://orcid.org/0009-0007-8072-8649"
+date-released: "2026-07-26"
+repository-code: "https://github.com/albertovillaosorno/ameyalli"
+url: "https://raw.githubusercontent.com/albertovillaosorno/ameyalli/main/ameyalli_yetlanezi.pdf"
+doi: "10.5281/zenodo.24667075"
+abstract: "Estudio filológico y antroponímico de Ameyalli Yetlanezi con fuentes del náhuatl colonial y frecuencias de prenombres en la Ciudad de México."
+keywords:
+  - "ameyalli"
+  - "antroponimia"
+  - "ciudad-de-mexico"
+  - "codice-florentino"
+  - "datos-abiertos"
+  - "filologia"
+  - "fuentes-coloniales"
+  - "lenguas-indigenas"
+  - "lexicografia"
+  - "linguistica-historica"
+  - "mesoamerica"
+  - "morfologia"
+  - "nahuatl"
+  - "nahuatl-clasico"
+  - "onomastica"
+  - "prenombres"
+  - "registro-civil"
+  - "semantica-historica"
+  - "variacion-ortografica"
+  - "yetlanezi"
+preferred-citation:
+  type: thesis
+  title: "Ameyalli Yetlanezi"
+  authors:
+    - given-names: Alberto
+      family-names: Villa Osorno
+      orcid: "https://orcid.org/0009-0007-8072-8649"
+  year: 2026
+  month: 7
+  url: "https://raw.githubusercontent.com/albertovillaosorno/ameyalli/main/ameyalli_yetlanezi.pdf"
+  doi: "10.5281/zenodo.24667075"
